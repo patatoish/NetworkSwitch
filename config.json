@@ -1,0 +1,10 @@
+{
+  "hotkeys": {
+    "normal": "ctrl+alt+n",
+    "off": "ctrl+alt+o",
+    "throttle": "ctrl+alt+t",
+    "ghost": "ctrl+alt+g",
+    "mute": "ctrl+alt+m",
+    "cycle": "ctrl+alt+s"
+  }
+}
